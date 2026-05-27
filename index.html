@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - SpecSheet</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+      line-height: 1.7;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    .header {
+      background: linear-gradient(135deg, #6200EE 0%, #3700B3 100%);
+      color: #fff;
+      padding: 48px 24px;
+      text-align: center;
+      border-radius: 0 0 32px 32px;
+    }
+    .header h1 { font-size: 28px; margin-bottom: 8px; }
+    .header p { opacity: 0.85; font-size: 15px; }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+    .lang-toggle {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .lang-toggle a {
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 20px;
+      background: #e8e8ed;
+      color: #1d1d1f;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+    .lang-toggle a:hover { background: #d1d1d6; }
+    .lang-toggle a.active { background: #6200EE; color: #fff; }
+    .section-en, .section-ar { display: none; }
+    .section-en.active, .section-ar.active { display: block; }
+    .section-ar { direction: rtl; }
+    .section {
+      background: #fff;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      transition: box-shadow 0.2s;
+    }
+    .section:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+    .section h2 {
+      font-size: 18px;
+      color: #6200EE;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px; height: 26px;
+      background: #6200EE;
+      color: #fff;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .section p { font-size: 15px; color: #515154; margin-bottom: 8px; }
+    .section ul { margin: 8px 0 8px 20px; color: #515154; font-size: 15px; }
+    .section ul li { margin-bottom: 4px; }
+    .section .highlight {
+      background: #f5f0ff;
+      border-left: 3px solid #6200EE;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+    .section-ar .highlight { border-left: none; border-right: 3px solid #6200EE; }
+    .section-ar ul { margin: 8px 20px 8px 0; }
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #86868b;
+      font-size: 13px;
+    }
+    @media (max-width: 600px) {
+      .header { padding: 32px 16px; border-radius: 0 0 24px 24px; }
+      .header h1 { font-size: 22px; }
+      .section { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <svg width="48" height="48" viewBox="0 0 512 512" style="margin-bottom:12px;">
+    <rect x="16" y="16" width="480" height="480" rx="96" fill="rgba(255,255,255,0.15)"/>
+    <rect x="136" y="96" width="240" height="320" rx="24" fill="#fff" opacity="0.95"/>
+    <rect x="168" y="156" width="176" height="8" rx="4" fill="#6200EE" opacity="0.3"/>
+    <rect x="168" y="184" width="120" height="8" rx="4" fill="#6200EE" opacity="0.3"/>
+    <rect x="168" y="228" width="176" height="8" rx="4" fill="#6200EE" opacity="0.3"/>
+    <rect x="168" y="256" width="120" height="8" rx="4" fill="#6200EE" opacity="0.3"/>
+    <rect x="168" y="300" width="176" height="8" rx="4" fill="#6200EE" opacity="0.3"/>
+    <rect x="168" y="328" width="120" height="8" rx="4" fill="#6200EE" opacity="0.3"/>
+    <circle cx="376" cy="384" r="48" fill="#03DAC6"/>
+    <polyline points="352,384 368,400 400,368" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <h1>Privacy Policy</h1>
+  <p>SpecSheet — Professional Project Scoping Tool</p>
+  <div class="badge">Last Updated: May 27, 2026</div>
+</div>
+
+<div class="container">
+
+  <div class="lang-toggle">
+    <a href="#" onclick="switchLang('en')" id="lang-en" class="active">English</a>
+    <a href="#" onclick="switchLang('ar')" id="lang-ar">العربية</a>
+  </div>
+
+  <!-- ==================== ENGLISH ==================== -->
+  <div class="section-en active" id="content-en">
+
+    <div class="section">
+      <h2><span class="num">1</span> Introduction</h2>
+      <p>SpecSheet ("we," "our," or "the App") is a local productivity tool designed for creating technical project specifications. This Privacy Policy explains how we handle user information. We are committed to protecting your privacy and have designed our app to operate entirely offline with no data collection.</p>
+      <p>By using SpecSheet, you agree to the practices described in this policy. If you do not agree, please discontinue use of the app.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">2</span> Information We Collect</h2>
+      <p><strong>We do not collect any personal information.</strong> SpecSheet is a fully offline application. All data you enter—project names, descriptions, technical specifications, design tokens, and estimates—is stored exclusively on your device using a local database (Hive).</p>
+      <p>The following non-personal technical data may be collected automatically by Google Play Services and the Android operating system:</p>
+      <ul>
+        <li>Device model and operating system version</li>
+        <li>General device identifiers (not IMEI or personally identifiable)</li>
+        <li>Anonymous crash reports and performance data</li>
+        <li>App install and update events (via Google Play Console)</li>
+      </ul>
+      <div class="highlight">This anonymous data is collected by Google Play Services for analytics and crash reporting. It cannot be linked to your identity and is used solely to improve app stability and performance.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">3</span> How We Use Information</h2>
+      <p>Since no personal data is collected, the use of information is limited to:</p>
+      <ul>
+        <li><strong>Local Storage:</strong> Your projects and specifications are saved locally on your device for your exclusive use.</li>
+        <li><strong>Clipboard Access:</strong> You may copy generated specifications to your device clipboard for use in other applications. This action is user-initiated and not tracked.</li>
+        <li><strong>Crash Reporting:</strong> Anonymous crash data helps us identify and fix bugs to improve app reliability.</li>
+      </ul>
+      <p>We do not sell, rent, trade, or share your personal data with any third party. Period.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">4</span> Data Storage and Security</h2>
+      <p>All data is stored locally using Hive, a high-performance local database optimized for Flutter applications. Data persistence is managed entirely on your device.</p>
+      <ul>
+        <li><strong>Encryption:</strong> Data is not encrypted by default. We recommend enabling Full Disk Encryption on your device (Settings → Security → Encrypt phone).</li>
+        <li><strong>Data Deletion:</strong> You can delete individual projects from within the app, or clear all app data via your device settings (Settings → Apps → SpecSheet → Clear storage).</li>
+        <li><strong>No Cloud Storage:</strong> No data is uploaded to any cloud server, backup service, or remote database.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">5</span> Third-Party Services</h2>
+      <p>SpecSheet does not integrate any third-party analytics, advertising, tracking, or social media services.</p>
+      <p>The only third-party service that interacts with the app is <strong>Google Play Services</strong>, which is required to run Android applications. Google Play Services may collect anonymous usage data as described in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">6</span> Children's Privacy</h2>
+      <p>SpecSheet is safe for users of all ages. We do not collect any personal information from any user, regardless of age. In compliance with the Children's Online Privacy Protection Act (COPPA), we do not knowingly collect, use, or disclose personal information from children under 13.</p>
+      <p>Since no data is collected from any user, no special age-based restrictions are necessary. However, children should always obtain parental consent before using any application.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">7</span> Device Permissions</h2>
+      <p>SpecSheet requires <strong>zero special permissions</strong> to operate. The app does not request access to:</p>
+      <ul>
+        <li>Camera or microphone</li>
+        <li>Location services (GPS)</li>
+        <li>Contacts or phone</li>
+        <li>Storage or media files</li>
+        <li>SMS or phone calls</li>
+        <li>Account credentials or sync</li>
+      </ul>
+      <div class="highlight">The only system capability used is the Clipboard (copy/paste), which is initiated by your explicit action.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">8</span> Your Rights and Control</h2>
+      <p>You have full control over your data at all times:</p>
+      <ul>
+        <li><strong>Access:</strong> View all your data directly within the app at any time.</li>
+        <li><strong>Delete:</strong> Remove individual projects or all data instantly.</li>
+        <li><strong>Export:</strong> Copy specifications to clipboard or generate Markdown files for external use.</li>
+        <li><strong>Opt-out:</strong> Disable anonymous crash reporting from your device settings (Settings → Privacy → Usage & diagnostics).</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">9</span> Changes to This Policy</h2>
+      <p>We may update this Privacy Policy to reflect changes in our practices or applicable laws. Updates will be posted here with a revised "Last Updated" date. Material changes will be communicated through the app's update notes on Google Play.</p>
+      <p>We encourage you to review this policy periodically.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">10</span> Contact Us</h2>
+      <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
+      <ul>
+        <li><strong>Google Play Store:</strong> Leave feedback or a review on the SpecSheet listing</li>
+        <li><strong>In-App:</strong> Use the Privacy Policy screen within the app</li>
+      </ul>
+      <div class="highlight">We aim to respond to all inquiries within 5 business days.</div>
+    </div>
+
+  </div>
+
+  <!-- ==================== ARABIC ==================== -->
+  <div class="section-ar" id="content-ar">
+
+    <div class="section">
+      <h2><span class="num">١</span> مقدمة</h2>
+      <p>تطبيق SpecSheet ("نحن" أو "التطبيق") هو أداة إنتاجية محلية لإنشاء المواصفات الفنية للمشاريع. توضح سياسة الخصوصية هذه كيفية تعاملنا مع معلومات المستخدمين. نحن ملتزمون بحماية خصوصيتك وقد صممنا تطبيقنا ليعمل بالكامل دون اتصال بالإنترنت وبدون جمع أي بيانات.</p>
+      <p>باستخدامك للتطبيق، فإنك توافق على الممارسات الموضحة في هذه السياسة. إذا كنت لا توافق، يُرجى التوقف عن استخدام التطبيق.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">٢</span> البيانات التي نجمعها</h2>
+      <p><strong>نحن لا نجمع أي معلومات شخصية على الإطلاق.</strong> SpecSheet هو تطبيق يعمل بالكامل دون اتصال بالإنترنت. جميع البيانات التي تدخلها—أسماء المشاريع، الأوصاف، المواصفات الفنية، التصاميم، والتقديرات—تُخزن حصرياً على جهازك باستخدام قاعدة بيانات محلية (Hive).</p>
+      <p>البيانات التقنية غير الشخصية التالية قد تُجمع تلقائياً بواسطة Google Play Services ونظام Android:</p>
+      <ul>
+        <li>نوع الجهاز وإصدار نظام التشغيل</li>
+        <li>معرفات جهاز عامة (وليس IMEI أو معلومات تعريف شخصية)</li>
+        <li>تقارير أعطال مجهولة وبيانات أداء</li>
+        <li>أحداث تثبيت وتحديث التطبيق (عبر Google Play Console)</li>
+      </ul>
+      <div class="highlight">هذه البيانات المجهولة تُجمع بواسطة Google Play Services لأغراض التحليل وإعداد التقارير. لا يمكن ربطها بهويتك وتُستخدم فقط لتحسين استقرار وأداء التطبيق.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">٣</span> كيفية استخدام البيانات</h2>
+      <p>نظراً لعدم جمع أي بيانات شخصية، فإن استخدام البيانات يقتصر على:</p>
+      <ul>
+        <li><strong>التخزين المحلي:</strong> مشاريعك ومواصفاتك تُحفظ محلياً على جهازك لاستخدامك الحصري.</li>
+        <li><strong>الوصول إلى الحافظة:</strong> يمكنك نسخ المواصفات المُنشأة إلى حافظة جهازك لاستخدامها في تطبيقات أخرى. هذا الإجراء يبدأه المستخدم ولا يتم تتبعه.</li>
+        <li><strong>تقارير الأعطال:</strong> بيانات الأعطال المجهولة تساعدنا في تحديد وإصلاح الأخطاء لتحسين موثوقية التطبيق.</li>
+      </ul>
+      <p>نحن لا نبيع أو نؤجر أو نتبادل أو نشارك بياناتك الشخصية مع أي طرف ثالث. نقطة.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">٤</span> تخزين البيانات وأمنها</h2>
+      <p>جميع البيانات تُخزن محلياً باستخدام Hive، وهي قاعدة بيانات محلية عالية الأداء محسنة لتطبيقات Flutter. إدارة تخزين البيانات تتم بالكامل على جهازك.</p>
+      <ul>
+        <li><strong>التشفير:</strong> البيانات غير مشفرة افتراضياً. نوصي بتفعيل تشفير القرص بالكامل على جهازك (الإعدادات ← الأمان ← تشفير الهاتف).</li>
+        <li><strong>حذف البيانات:</strong> يمكنك حذف المشاريع الفردية من داخل التطبيق، أو مسح جميع بيانات التطبيق عبر إعدادات جهازك (الإعدادات ← التطبيقات ← SpecSheet ← مسح التخزين).</li>
+        <li><strong>بدون تخزين سحابي:</strong> لا يتم رفع أي بيانات إلى أي خادم سحابي أو خدمة نسخ احتياطي أو قاعدة بيانات عن بُعد.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">٥</span> خدمات الطرف الثالث</h2>
+      <p>SpecSheet لا يدمج أي خدمات تحليلات أو إعلانات أو تتبع أو وسائل تواصل اجتماعي تابعة لطرف ثالث.</p>
+      <p>الخدمة الوحيدة التي قد تتفاعل مع التطبيق هي <strong>Google Play Services</strong>، المطلوبة لتشغيل تطبيقات Android. قد تجمع Google Play Services بيانات استخدام مجهولة كما هو موضح في <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google</a>.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">٦</span> خصوصية الأطفال</h2>
+      <p>SpecSheet آمن للمستخدمين من جميع الأعمار. نحن لا نجمع أي معلومات شخصية من أي مستخدم بغض النظر عن عمره. وفقاً لقانون حماية خصوصية الأطفال على الإنترنت (COPPA)، نحن لا نجمع أو نستخدم أو نكشف عن معلومات شخصية من الأطفال تحت سن 13 عاماً عن قصد.</p>
+      <p>نظراً لعدم جمع أي بيانات من أي مستخدم، لا توجد قيود خاصة بالعمر ضرورية. ومع ذلك، يجب على الأطفال دائماً الحصول على موافقة الوالدين قبل استخدام أي تطبيق.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">٧</span> صلاحيات الجهاز</h2>
+      <p>SpecSheet لا يتطلب <strong>أي صلاحيات خاصة</strong> للتشغيل. التطبيق لا يطلب الوصول إلى:</p>
+      <ul>
+        <li>الكاميرا أو الميكروفون</li>
+        <li>خدمات الموقع (GPS)</li>
+        <li>جهات الاتصال أو الهاتف</li>
+        <li>التخزين أو ملفات الوسائط</li>
+        <li>الرسائل النصية أو المكالمات</li>
+        <li>بيانات الحساب أو المزامنة</li>
+      </ul>
+      <div class="highlight">الإمكانية الوحيدة المستخدمة هي الحافظة (نسخ/لصق)، والتي تتم بناءً على إجراء صريح منك.</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">٨</span> حقوقك والتحكم في بياناتك</h2>
+      <p>لديك السيطرة الكاملة على بياناتك في جميع الأوقات:</p>
+      <ul>
+        <li><strong>الوصول:</strong> عرض جميع بياناتك مباشرة داخل التطبيق في أي وقت.</li>
+        <li><strong>الحذف:</strong> إزالة المشاريع الفردية أو جميع البيانات فوراً.</li>
+        <li><strong>التصدير:</strong> نسخ المواصفات إلى الحافظة أو إنشاء ملفات Markdown للاستخدام الخارجي.</li>
+        <li><strong>الإلغاء:</strong> تعطيل تقارير الأعطال المجهولة من إعدادات جهازك (الإعدادات ← الخصوصية ← الاستخدام والتشخيص).</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">٩</span> التغييرات على هذه السياسة</h2>
+      <p>قد نقوم بتحديث سياسة الخصوصية هذه لتعكس التغييرات في ممارساتنا أو القوانين المعمول بها. سيتم نشر التحديثات هنا مع تاريخ "آخر تحديث" منقح. سيتم الإبلاغ عن التغييرات الجوهرية من خلال ملاحظات تحديث التطبيق على Google Play.</p>
+      <p>نشجعك على مراجعة هذه السياسة بشكل دوري.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">١٠</span> اتصل بنا</h2>
+      <p>إذا كان لديك أي أسئلة أو استفسارات أو طلبات بخصوص سياسة الخصوصية هذه أو ممارسات البيانات لدينا، يُرجى التواصل معنا:</p>
+      <ul>
+        <li><strong>متجر Google Play:</strong> اترك تقييماً أو مراجعة على صفحة SpecSheet</li>
+        <li><strong>داخل التطبيق:</strong> استخدم شاشة سياسة الخصوصية داخل التطبيق</li>
+      </ul>
+      <div class="highlight">نهدف إلى الرد على جميع الاستفسارات في غضون 5 أيام عمل.</div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 SpecSheet. All rights reserved.</p>
+    <p>This privacy policy complies with Google Play Store requirements and applicable data protection laws.</p>
+  </footer>
+
+</div>
+
+<script>
+function switchLang(lang) {
+  document.getElementById('content-en').classList.remove('active');
+  document.getElementById('content-ar').classList.remove('active');
+  document.getElementById('lang-en').classList.remove('active');
+  document.getElementById('lang-ar').classList.remove('active');
+  document.getElementById('content-' + lang).classList.add('active');
+  document.getElementById('lang-' + lang).classList.add('active');
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.documentElement.lang = lang;
+}
+</script>
+
+</body>
+</html>
